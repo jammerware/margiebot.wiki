@@ -7,6 +7,7 @@ MargieBot is designed to be easy to understand, quick to get started with, and f
 ```
 Bot myBot = new Bot("<your bot's slack API token>");
 myBot.RespondsTo("Hi Margie").With("Hey, friend!");
+myBot.Connect();
 ```
 
 ## Flexible & Powerful
