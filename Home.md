@@ -6,7 +6,7 @@ MargieBot is designed to be easy to understand, quick to get started with, and f
 
 ```
 Bot myBot = new Bot("<your bot's slack API token>");
-myBot.MessageReceived += (string message) => { Console.Debug.WriteLine(message); };
+myBot.RespondsTo("Hi Margie").With("Hey, friend!");
 ```
 
 ## Flexible & Powerful
@@ -19,6 +19,7 @@ public class TechDebtResponseProcessor : IResponseProcessor
         {
             return
                 Regex.IsMatch(context.Message.Text, "\btechnical debt\b") &&
+                context.Message.ChatHub.Type == SlackChatHubType.Channel &&
                 context.UserNameCache[context.Message.User] == "obnoxious coworker" &&
                 DateTime.Now.Minute > 30;
         }
