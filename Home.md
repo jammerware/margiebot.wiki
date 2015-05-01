@@ -11,3 +11,28 @@ myBot.MessageReceived += (string message) => { Console.Debug.WriteLine(message);
 
 ## Flexible & Powerful
 If you can write it in C# or VB, MargieBot can bring it to life in Slack. Want to call a coworker a scruffy-looking nerf-herder every time he says the phrase "technical debt" in a public channel, but only if it's at the bottom of the hour? MargieBot has your back.
+
+```
+public class TechDebtResponseProcessor : IResponseProcessor
+    {
+        public bool CanRespond(MargieContext context)
+        {
+            return
+                Regex.IsMatch(context.Message.Text, "\btechnical debt\b") &&
+                context.UserNameCache[context.Message.User] == "obnoxious coworker" &&
+                DateTime.Now.Minute > 30;
+        }
+
+        public string GetResponse(MargieContext context)
+        {
+            return "God, " + context.Message.FormattedUser + ", you're such a scruffy-looking nerf-herder.";
+        }
+
+        public bool ResponseRequiresBotMention(MargieContext context)
+        {
+            return false;
+        }
+}
+
+myBot.ResponseProcessors.Add(new TechDebtResponseProcessor());
+```
