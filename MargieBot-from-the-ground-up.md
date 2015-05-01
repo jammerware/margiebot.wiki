@@ -1,4 +1,3 @@
-# MargieBot | From the ground up
 ## Configuring Slack
 The first step on your journey to bot mastery is defining a new bot in the settings area of your Slack team. Go to `<yourteam>.slack.com/services`, and you'll be confronted with a menu that looks a bit like this: 
 
