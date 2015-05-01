@@ -14,7 +14,7 @@ If you can write it in C# or VB, MargieBot can bring it to life in Slack. Want t
 
 ```
 public class TechDebtResponseProcessor : IResponseProcessor
-    {
+{
         public bool CanRespond(MargieContext context)
         {
             return
