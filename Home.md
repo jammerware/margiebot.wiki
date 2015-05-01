@@ -1,5 +1,5 @@
 # Welcome to MargieBot
-MargieBot is a very simple bot framework for [Slack](http://slack.com), one of the coolest free chat and collaboration web applications in the history of time. MargieBot is written in C#.NET, and it's designed to make creating bots for Slack accessible to anyone who knows a little C# or VB and has a vision for fun and/or helpful bot interactions. 
+MargieBot is a simple bot framework for [Slack](http://slack.com), one of the coolest free chat and collaboration web applications around. MargieBot is written in C#.NET, and it's designed to make creating bots for Slack accessible to anyone who knows a little C# or VB and has a vision for fun and/or helpful bot interactions. 
 
 ## Programmer-intuitive
 MargieBot is designed to be easy to understand, quick to get started with, and fun to use. 
@@ -33,3 +33,5 @@ public class TechDebtResponseProcessor : IResponseProcessor
 
 myBot.ResponseProcessors.Add(new TechDebtResponseProcessor());
 ```
+
+To get started, check out our guide on configuring MargieBot's responses, our tips and tricks, or, if you're brand new to Slack and its bots, MargieBot from the ground up. Thanks for checking out MargieBot!
