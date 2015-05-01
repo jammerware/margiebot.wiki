@@ -28,11 +28,6 @@ public class TechDebtResponseProcessor : IResponseProcessor
         {
             return "God, " + context.Message.FormattedUser + ", you're such a scruffy-looking nerf-herder.";
         }
-
-        public bool ResponseRequiresBotMention(MargieContext context)
-        {
-            return false;
-        }
 }
 
 myBot.ResponseProcessors.Add(new TechDebtResponseProcessor());
