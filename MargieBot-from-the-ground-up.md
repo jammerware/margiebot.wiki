@@ -13,3 +13,5 @@ Get the MargieBot solution from this github repository ([here](https://github.co
 ![Downloading MargieBot's Source](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/downloading-margie-source.png)
 
 Open the solution in Visual Studio 2013 or greater (Community Edition works if you, too, are a poor developer) and Build All. This will kick a file called `MargieBot.dll` file into the `/bin/Debug` folder of the solution. You'll reference this when you start your own project.
+
+(to be continued)
