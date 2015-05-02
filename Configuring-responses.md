@@ -4,4 +4,4 @@ To accommodate this diversity of purpose, MargieBot has a few different methods 
 
 * [Super Fly Mega EZ Syntactic Sugary Response Processors (not their actual name)](https://github.com/jammerware/margiebot/wiki/Supa-Fly-Mega-EZ-Syntactic-Sugary-Response-Processors-(not-their-actual-name))
 * [Inline Lambda Response Processors](https://github.com/jammerware/margiebot/wiki/Inline-Lambda-Response-Processors)
-* Standalone Response Processors
+* [Standalone Response Processors](https://github.com/jammerware/margiebot/wiki/Standalone-Response-Processors)
