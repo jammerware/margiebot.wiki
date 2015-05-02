@@ -1,0 +1,1 @@
+There definitely are some tips. Also some tricks. I'll put them here when I remember them.
