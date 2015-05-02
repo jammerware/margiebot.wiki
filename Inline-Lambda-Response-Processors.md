@@ -22,4 +22,4 @@ As you can see, inline lambda response processors expose the flexible world of V
 ![Down, girl!](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/hitting-on-slackbot.png)
 
 ### Notes about Inline Lambda Response Processors
-* the argument `context` of type `MargieContext` is passed to both the `canRespond` and `getResponse` parameterized methods of the processor created using this syntax. It contains helpful state information about your bot and the details of the message triggering the evaluation. You can find more details on `MargieContext` in the Tips and Tricks guide.
+* the argument `context` of type `MargieContext` is passed to both the `canRespond` and `getResponse` parameterized methods of the processor created using this syntax. It contains helpful state information about your bot and the details of the message triggering the evaluation. You can find more details on `MargieContext` on the [Tips and Tricks](https://github.com/jammerware/margiebot/wiki/Tips-&-Tricks-for-MargieBot-Pros) page.
