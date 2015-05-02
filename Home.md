@@ -1,5 +1,5 @@
 # Welcome to MargieBot
-MargieBot is a simple bot framework for [Slack](http://slack.com), one of the coolest free chat and collaboration web applications around. MargieBot is written in C#.NET, and it's designed to make creating bots for Slack accessible to anyone who knows a little C# or VB and has a vision for bot interactions that are fun or helpful - sometimes even both. 
+[MargieBot](https://github.com/jammerware/margiebot) is a simple bot framework for [Slack](http://slack.com), one of the coolest free chat and collaboration web applications around. MargieBot is written in C#.NET, and it's designed to make creating bots for Slack accessible to anyone who knows a little C# or VB and has a vision for bot interactions that are fun or helpful - sometimes even both. 
 
 ## Programmer-intuitive
 MargieBot is designed to be easy to understand, quick to get started with, and fun to use. 
