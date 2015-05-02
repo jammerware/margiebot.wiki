@@ -10,7 +10,7 @@ myBot.RespondsTo("Heya").With("Heya, amigo!");
 Unsurprisingly, this does exactly what it says on the tin:
 ![Super simple syntactically sugar-like response](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/sugar-response.png)
 
-As of now, this kind of thing is most of what this configuration syntax can do. It's also possible to force your bot only to respond when it's specifically mentioned in the message received (which is often advisable to avoid spam) by appending `.IfBotIsMentioned()` to the end of the call like this:
+You can also force your bot only to respond when it's specifically mentioned in the message received (which is often advisable to avoid spam) by appending `.IfBotIsMentioned()` to the end of the call like this:
 
 ```
 myBot.RespondsTo("Heya").With("Heya, amigo!").IfBotIsMentioned();
