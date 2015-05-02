@@ -19,5 +19,5 @@ myBot.RespondsTo("Heya").With("Heya, amigo!").IfBotIsMentioned();
 This stops your bot from rudely interrupting if users are "heya"-ing each other and not your bot.
 
 ### Notes about SFMEZSSRs
-* Unless the "isRegex" argument is passed to the `.RespondsTo()` method, the expression will be matched case-insensitively.
+* Unless the `bool isRegex` argument is passed to the `.RespondsTo()` method, the expression will be matched case-insensitively.
 * You can chain `.With()` calls when configuring this way to provide multiple responses to a specific expression (like this: `myBot.RespondsTo("Heya").With("Hey").With("Hi").With("How are ya?")`). Your bot will choose a random expression if multiple responses are provided.
