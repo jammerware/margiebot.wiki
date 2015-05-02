@@ -16,7 +16,13 @@ As of now, this kind of thing is most of what this configuration syntax can do. 
 myBot.RespondsTo("Heya").With("Heya, amigo!").IfBotIsMentioned();
 ```
 
-This stops your bot from rudely interrupting if users are "heya"-ing each other and not your bot.
+This stops your bot from rudely interrupting if users are "heya"-ing each other and not your bot. Without `.IfBotIsMentioned()`:
+
+![Calm down, Margie.](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/margie-gets-hype.png)
+
+And with `.IfBotIsMentioned()`:
+
+![Much better.](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/margie-calms-down.png)
 
 ### Notes about SFMEZSSRs
 * Unless the `bool isRegex` argument is passed to the `.RespondsTo()` method, the expression will be matched case-insensitively.
