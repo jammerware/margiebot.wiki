@@ -34,4 +34,4 @@ public class TechDebtResponseProcessor : IResponseProcessor
 myBot.ResponseProcessors.Add(new TechDebtResponseProcessor());
 ```
 
-To get started, check out our guide on [configuring MargieBot's responses](https://github.com/jammerware/margiebot/wiki/Configuring-responses), our tips and tricks, or, if you're brand new to Slack and its bots, [MargieBot from the ground up](https://github.com/jammerware/margiebot/wiki/MargieBot-from-the-ground-up). Thanks for checking out MargieBot!
+To get started, check out our guide on [configuring MargieBot's responses](https://github.com/jammerware/margiebot/wiki/Configuring-responses), our [tips and tricks](https://github.com/jammerware/margiebot/wiki/Tips-&-Tricks-for-MargieBot-Pros), or, if you're brand new to Slack and its bots, [MargieBot from the ground up](https://github.com/jammerware/margiebot/wiki/MargieBot-from-the-ground-up). Thanks for checking out MargieBot!
