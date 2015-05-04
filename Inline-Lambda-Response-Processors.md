@@ -4,10 +4,10 @@ If you've always dreamed of a world in which your bot occasionally hits on Slack
 
 ```
 IResponseProcessor myProcessor = InlineResponseProcessorHelper.Create(
-    (MargieContext context) => { 
+    (ResponseContext context) => { 
         return (context.Message.User == Constants.SLACKBOTS_USERID && new Random().Next(4) <= 1); 
     },
-    (MargieContext context) => { 
+    (ResponseContext context) => { 
         return "Slackbot, your place in server memory looks even more handsome than usual today!" 
     },
     false
