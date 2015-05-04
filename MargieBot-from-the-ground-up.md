@@ -58,3 +58,9 @@ Don't forget to use the `.ResponseProcessors` and `.Aliases` to customize your b
 myBot.Aliases = new List<string>() { "Margie" };
 myBot.ResponseProcessors.Add(myCustomProcessorThatIMadeUp);
 ```
+
+When your bot has been configured to your satisfaction, just call `.Connect()` on it and watch the magic start:
+
+``` await myBot.Connect(); // this is where the magic starts ```
+
+And there you have it - a custom bot running in the solution and architecture of your choice.
