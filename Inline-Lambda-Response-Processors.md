@@ -5,7 +5,7 @@ If you've always dreamed of a world in which your bot occasionally hits on Slack
 ```
 IResponseProcessor myProcessor = InlineResponseProcessorHelper.Create(
     (ResponseContext context) => { 
-        return (context.Message.User == Constants.SLACKBOTS_USERID && new Random().Next(4) <= 1); 
+        return (context.Message.User.IsSlackbot && new Random().Next(4) <= 1); 
     },
     (ResponseContext context) => { 
         return "Slackbot, your place in server memory looks even more handsome than usual today!" 
