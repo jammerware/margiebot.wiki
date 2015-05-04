@@ -13,7 +13,9 @@ One thing that you'll probably find as you're writing your response processors (
 Out of the box, this property will only be true if someone specifically mentions (using the @ symbol) your bot OR if they use your bot's name exactly (though this test is performed case-insensitively). 
 
 So this message will cause the `BotWasMentioned` property to be `true`:
+
 ![Talking directly to Margie](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/direct-bot-mention.png)
 
 As will this one:
+
 ![Informal Margie mention](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/informal-bot-mention.png)
