@@ -16,7 +16,7 @@ If you can write it in C# or VB, MargieBot can bring it to life in Slack. Want t
 ```
 public class TechDebtResponseProcessor : IResponseProcessor
 {
-        public bool CanRespond(MargieContext context)
+        public bool CanRespond(ResponseContext context)
         {
             return
                 Regex.IsMatch(context.Message.Text, "\btechnical debt\b") &&
@@ -25,7 +25,7 @@ public class TechDebtResponseProcessor : IResponseProcessor
                 DateTime.Now.Minute > 30;
         }
 
-        public string GetResponse(MargieContext context)
+        public string GetResponse(ResponseContext context)
         {
             return "God, " + context.Message.FormattedUser + ", you're such a scruffy-looking nerf-herder.";
         }
