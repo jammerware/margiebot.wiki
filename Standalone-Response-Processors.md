@@ -5,7 +5,7 @@ public class PatchNotesResponseProcessor : IResponseProcessor
 {
     public bool CanRespond(ResponseContext context)
     {
-        return Regex.IsMatch(context.Message.Text, @"\b(what's new)\b", RegexOptions.IgnoreCase);
+        return context.Message.BotWasMentioned && Regex.IsMatch(context.Message.Text, @"\b(what's new)\b", RegexOptions.IgnoreCase);
     }
 
     public string GetResponse(ResponseContext context)
