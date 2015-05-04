@@ -51,3 +51,10 @@ myBot.MessageReceived += (string messageData) {
     // this is fired each time your bot receives a message, which, let me tell you, will be often
 };
 ```
+
+Don't forget to use the `.ResponseProcessors` and `.Aliases` to customize your bot - that's the whole point, right?
+
+```
+myBot.Aliases = new List<string>() { "Margie" };
+myBot.ResponseProcessors.Add(myCustomProcessorThatIMadeUp);
+```
