@@ -12,10 +12,14 @@ One thing that you'll probably find as you're writing your response processors (
 
 Out of the box, this property will only be true if someone specifically mentions (using the @ symbol) your bot OR if they use your bot's name exactly (though this test is performed case-insensitively). 
 
-So this message will cause the `BotWasMentioned` property to be `true`:
+So if you've named your bot "MargieBot", this message will cause the `BotWasMentioned` property to be `true`:
 
 ![Talking directly to Margie](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/direct-bot-mention.png)
 
 As will this one:
 
 ![Informal Margie mention](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/informal-bot-mention.png)
+
+However, to make your bot feel more responsive and to allow your users to interact with it more naturally, you might find it helpful to "alias" your bot so that the `BotWasMentioned` property will be set to `true` when your users enter an informal name for your bot. In the example application, notice that we add a single alias - "Margie". This allows us to respond naturally when a user forgets that our bot's full name is actually MargieBot but is expecting an answer anyway.
+
+![Oops, forgot her name](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/alias-example.png)
