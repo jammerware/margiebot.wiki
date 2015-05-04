@@ -3,19 +3,18 @@ The syntax to define these processors is slightly wordier than that of [SFMEZSSR
 If you've always dreamed of a world in which your bot occasionally hits on Slackbot when he speaks, this one goes out to you.
 
 ```
-IResponseProcessor myProcessor = InlineResponseProcessorHelper.Create(
+IResponseProcessor myProcessor = myBot.Create(
     (ResponseContext context) => { 
         return (context.Message.User.IsSlackbot && new Random().Next(4) <= 1); 
     },
     (ResponseContext context) => { 
         return "Slackbot, your place in server memory looks even more handsome than usual today!" 
-    },
-    false
+    }
 ));
 myBot.ResponseProcessors.Add(myProcessor);
 ```
 
-The first lambda expression should return a simple boolean indicating whether your processor wants to respond to the incoming message. The second should return a string containing the response.
+The first parameter, `canRespond`, should be a lambda expression that returns a simple boolean indicating whether your processor wants to respond to the incoming message. The second parameter, `getResponse`, should be another lambda that returns a string containing the response.
 
 As you can see, inline lambda response processors expose the flexible world of VB or C# to you, allowing you to drop in the lambda of your choice and go to town. 
 
