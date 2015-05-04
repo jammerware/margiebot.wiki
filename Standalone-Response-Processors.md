@@ -3,12 +3,12 @@ This method of configuring your bot is by far the most verbose, but if you're ol
 ```
 public class PatchNotesResponseProcessor : IResponseProcessor
 {
-    public bool CanRespond(MargieContext context)
+    public bool CanRespond(ResponseContext context)
     {
         return Regex.IsMatch(context.Message.Text, @"\b(what's new)\b", RegexOptions.IgnoreCase);
     }
 
-    public string GetResponse(MargieContext context)
+    public string GetResponse(ResponseContext context)
     {
         Version version = Assembly.GetExecutingAssembly().GetName().Version;
         string[] patchNotes = File.ReadAllLines("my-patch-notes.txt");
