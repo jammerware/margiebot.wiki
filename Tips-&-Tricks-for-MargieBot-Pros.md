@@ -8,4 +8,12 @@ An instance of ResponseContext is passed to both the `CanRespond` and `GetRespon
 See the example processors in the MargieBot.UI application for examples on how to leverage ResponseContext to bring your response processor to life (or just look at the MargieBot library for specifics on how ResponseContext is instantiated and populated).
 
 ##Bot Mentions
-One thing that you'll probably find as you're writing your response processors (at least if you're hoping to write relatively non-obnoxious ones, though we'll understand if you're not) is that you'll often reference the `BotWasMentioned` property of the `Message` in `ResponseContext` when determining whether your processor should respond. 
+One thing that you'll probably find as you're writing your response processors (at least if you're hoping to write relatively non-obnoxious ones, though we'll understand if you're not) is that you'll often reference the `BotWasMentioned` property of the `Message` in `ResponseContext` when determining whether your processor should respond.
+
+Out of the box, this property will only be true if someone specifically mentions (using the @ symbol) your bot OR if they use your bot's name exactly (though this test is performed case-insensitively). 
+
+So this message will cause the `BotWasMentioned` property to be `true`:
+![Talking directly to Margie](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/direct-bot-mention.png)
+
+As will this one:
+![Informal Margie mention](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/informal-bot-mention.png)
