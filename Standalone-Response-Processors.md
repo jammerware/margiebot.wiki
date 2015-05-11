@@ -8,7 +8,7 @@ public class PatchNotesResponseProcessor : IResponseProcessor
         return context.Message.BotWasMentioned && Regex.IsMatch(context.Message.Text, @"\b(what's new)\b", RegexOptions.IgnoreCase);
     }
 
-    public string GetResponse(ResponseContext context)
+    public BotMessage GetResponse(ResponseContext context)
     {
         Version version = Assembly.GetExecutingAssembly().GetName().Version;
         string[] patchNotes = File.ReadAllLines("my-patch-notes.txt");
@@ -23,7 +23,7 @@ public class PatchNotesResponseProcessor : IResponseProcessor
         }
         builder.AppendLine("```");
 
-        return builder.ToString();
+        return new BotMessage() { Text = builder.ToString() };
     }
 }
 
