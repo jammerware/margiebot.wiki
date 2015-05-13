@@ -1,23 +1,16 @@
 If you're new to Slack, Github, or even the object-oriented principles that make interacting with MargieBot a breeze, this guide is for you. Read on to build your own bot from the ground up.
 
-## Configuring Slack
+# Configuring Slack
 The first step on your journey to bot mastery is defining a new bot in the settings area of your Slack team. Go to `<yourteam>.slack.com/services`, and you'll be confronted with a menu that looks a bit like this: 
 
 ![Configuring Slack](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/configuring-slack-bot.png)
 
 Expand the "Bots" section and add a new one. Give it the name of your choice, and your bot is born! Be sure to make a note of the API token Slack issues your bot - you'll need it when you start building your bot.
 
-## Cloning & Compiling MargieBot
-Get the MargieBot solution from this github repository ([here](https://github.com/jammerware/margiebot) if you don't know where you are). Clone it if you want to stay up to date on new development with MargieBot, or just download the zip if you're not sold yet.
-
-![Downloading MargieBot's Source](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/downloading-margie-source.png)
-
-Open the solution in Visual Studio 2013 or greater ([Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) works if you, too, are a poor developer) and Build All. 
-
-## A fateful choice
+# A fateful choice
 At this point in the process, you have two choices. If you want to write a bot with custom behavior but don't have any interest in creating your own method of hosting it, you can borrow ours and modify it to suit your needs. On the other hand, if you want to oversee every detail of your bot's life and want to experience the fun and almost-definitely-not-nausea-inducing process of creating your own way to host and control it, you'll want to build your own bot host.
 
-### Using MargieBot UI
+## Using MargieBot UI
 ![MargieBot UI](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/debug-ui.png)
 
 MargieBot UI isn't much, but it's a great way to get up and running if your UI and control needs are small and your appetite for bot-driven fun is large. It's a simple WPF application designed to be run on your PC or a server of your choice - not ideal for situations with high-uptime requirements, but just fine for the casual bot author. We use it daily in our Slack.
@@ -30,11 +23,29 @@ Now, the bot running in your Slack is by default configured with a bunch of stoc
 
 That's all it takes - you've got your very own bot!
 
-### Building your own bot host
+## Building your own bot host
 Building a custom method of hosting your bot might seem like a daunting task, but it depending on your requirements it can be done with minimal head-and-or-heartache. The reward is unparalleled control over your bot. If you're curious about what an example bot host might look like, you can refer to the MargieBot.UI project in the repository. It's a simple example, but it does host a bot very effectively. 
 
-Your first task will be to decide what .NET technology you want to use to host your bot. Reasonable candidates (not necessarily in order of reasonableness) include Windows Forms, WPF, and Windows Services. Once you've decided, create your solution and reference the DLL called `MargieBot.dll` that gets built when you build the source code. This gives you access to all of Margie's functionality and the core class `Bot` which will represent your bot in code.
+Your first task will be to decide what .NET technology you want to use to host your bot. Reasonable candidates (not necessarily in order of reasonableness) include Windows Forms, WPF, and Windows Services. Once you've decided, create your solution and get ready to reference MargieBot.
 
+### Adding MargieBot to your project
+To add MargieBot to your project, you can either install her via [NuGet](https://www.nuget.org/) or clone the repository and compile the source yourself. Once you do, you'll have access to the core `Bot` class that you'll use to create your bot.
+
+#### Getting MargieBot via NuGet
+To add MargieBot to your project via NuGet, just go to `Tools` > `NuGet Package Manager` > `Package Manager Console` and type:
+
+```Install-Package MargieBot```
+
+Boom. The DLL will be downloaded and referenced in your project. Isn't NuGet sweet?
+
+#### Cloning and Compiling MargieBot
+Get the MargieBot solution from this github repository ([here](https://github.com/jammerware/margiebot) if you don't know where you are). Clone it if you want to stay up to date on new development with MargieBot, or just download the zip if you're not sold yet.
+
+![Downloading MargieBot's Source](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/downloading-margie-source.png)
+
+Open the solution in Visual Studio 2013 or greater ([Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) works if you, too, are a poor developer) and Build All. 
+
+# Bringing your bot to life
 To create your bot in code, all that's required is the API token given to you when you defined your bot in your Slack team settings:
 
 `Bot myBot = new Bot("your key goes here");`
