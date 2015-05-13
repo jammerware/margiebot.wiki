@@ -25,9 +25,11 @@ public class TechDebtResponseProcessor : IResponseProcessor
                 DateTime.Now.Minute > 30;
         }
 
-        public string GetResponse(ResponseContext context)
+        public BotMessage GetResponse(ResponseContext context)
         {
-            return "God, " + context.Message.FormattedUser + ", you're such a scruffy-looking nerf-herder.";
+            return new BotMessage() {
+                Text = "God, " + context.Message.FormattedUser + ", you're such a scruffy-looking nerf-herder.";
+            }
         }
 }
 
