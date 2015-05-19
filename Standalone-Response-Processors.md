@@ -38,7 +38,7 @@ Now, if you're saying to yourself, "Sure, that's fine, but I could do that with 
 
 _Get out._
 
-Just kidding. You're right. But if you want to see an example of a response processor that couldn't have been realized any other way, check out the [WeatherRequestResponseProcessor](https://github.com/jammerware/margiebot/blob/master/MargieBot.UI/Infrastructure/BotResponseProcessors/WeatherRequestResponseProcessor.cs) in the example application in the repository. The bottom line is that if a C# or VB class can do it, your response processor can too if you create it this way. Go nuts!
+Just kidding. You're right. But if you want to see an example of a response processor that couldn't have been realized any other way, check out the [WeatherRequestResponseProcessor](https://github.com/jammerware/margiebot/blob/master/MargieBot.ExampleResponseProcessors/ResponseProcessors/WeatherRequestResponseProcessor.cs) in the example application in the repository. The bottom line is that if a C# or VB class can do it, your response processor can too if you create it this way. Go nuts!
 
 ### Notes about Standalone Response Processors
 * the argument `context` of type `ResponseContext` is passed to both the `CanRespond` and `GetResponse` methods of your processor. It contains helpful state information about your bot and the details of the message triggering the evaluation. You can find more details on `ResponseContext` on the [Tips & Tricks](https://github.com/jammerware/margiebot/wiki/Tips-&-Tricks-for-MargieBot-Pros) page.
