@@ -46,9 +46,9 @@ Get the MargieBot solution from this github repository ([here](https://github.co
 Open the solution in Visual Studio 2013 or greater ([Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) works if you, too, are a poor developer) and Build All. 
 
 # Bringing your bot to life
-To create your bot in code, all that's required is the API token given to you when you defined your bot in your Slack team settings:
+To create your bot in code, all you need to do is call a parameterless constructor:
 
-`Bot myBot = new Bot("your key goes here");`
+`Bot myBot = new Bot();`
 
 The Bot class raises a couple of events that you can optionally listen for, if that's your thing:
 
@@ -70,8 +70,8 @@ myBot.Aliases = new List<string>() { "Margie" };
 myBot.ResponseProcessors.Add(myCustomProcessorThatIMadeUp);
 ```
 
-When your bot has been configured to your satisfaction, just call `.Connect()` on it and watch the magic start:
+When your bot has been configured to your satisfaction, just call `.Connect()` on it and pass the API token given to you when you defined your bot in your Slack team settings. Then watch the magic start:
 
-``` await myBot.Connect(); // this is where the magic starts ```
+``` await myBot.Connect("your key goes here"); // this is where the magic starts ```
 
 And there you have it - a custom bot running in the solution and architecture of your choice.
