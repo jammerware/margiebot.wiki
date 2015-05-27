@@ -26,7 +26,7 @@ That's all it takes - you've got your very own bot!
 ## Building your own bot host
 Building a custom method of hosting your bot might seem like a daunting task, but it depending on your requirements it can be done with minimal head-and-or-heartache. The reward is unparalleled control over your bot. If you're curious about what an example bot host might look like, you can refer to the MargieBot.UI project in the repository. It's a simple example, but it does host a bot very effectively. 
 
-Your first task will be to decide what .NET technology you want to use to host your bot. Reasonable candidates (not necessarily in order of reasonableness) include Windows Forms, WPF, and Windows Services. Once you've decided, create your solution and get ready to reference MargieBot.
+Your first task will be to decide what .NET technology you want to use to host your bot. Reasonable candidates (not necessarily in order of reasonableness) include Windows Forms, WPF, a console application, and Windows Services. Once you've decided, create your solution and get ready to reference MargieBot.
 
 ### Adding MargieBot to your project
 To add MargieBot to your project, you can either install her via [NuGet](https://www.nuget.org/) or clone the repository and compile the source yourself. Once you do, you'll have access to the core `Bot` class that you'll use to create your bot.
