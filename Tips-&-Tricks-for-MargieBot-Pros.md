@@ -6,7 +6,7 @@ An instance of ResponseContext is passed to both the `CanRespond` and `GetRespon
 * `UserNameCache` - a simple dictionary that relates userIDs to the names they chose when creating their slack accounts. This is helpful when you want to refer to someone by their Slack nickname (say, "jammer" or "ben") without specifically mentioning them in the Slack "@" sense. 
 * The `Get()` and `Set()` methods - Some responders benefit from being able to share data between them (for an example, see the `ScoreResponder` and `ScoreboardRequestResponder` examples in the sample application. You can use these methods to add data that will be received by the rest of the responders in order as they're asked to respond. You can also pre-populate the dictionary that these methods interact with using the `ResponseContext` property of the `Bot` instance itself.
 
-See the example responders in the MargieBot.UI application for examples on how to leverage ResponseContext to bring your response processor to life (or just look at the MargieBot library for specifics on how ResponseContext is instantiated and populated).
+See the example responders in the MargieBot.UI application for examples on how to leverage ResponseContext to bring your responder to life (or just look at the MargieBot library for specifics on how ResponseContext is instantiated and populated).
 
 ##Bot Mentions
 One thing that you'll probably find as you're writing your responders (at least if you're hoping to write relatively non-obnoxious ones, though we'll understand if you're not) is that you'll often reference the `BotWasMentioned` property of the `Message` in `ResponseContext` when determining whether your responder should respond.
