@@ -2,6 +2,6 @@ Under the hood, MargieBot uses a concept called "Response Processors" to evaluat
 
 To accommodate this diversity of purpose, MargieBot has a few different methods for defining response processors. Some are great for simple interactions (like canned automatic responses), while others are more suited to more complex operations that demand their own scope. Check them out below for further details in order of complexity, or [download the source of the repository](https://github.com/jammerware/margiebot) to see examples in motion. 
 
-* [Super Fly Mega EZ Syntactic Sugary Response Processors (not their actual name)](https://github.com/jammerware/margiebot/wiki/Supa-Fly-Mega-EZ-Syntactic-Sugary-Response-Processors-(not-their-actual-name))
+* [Super Fly Mega EZ Syntactic Sugary Responders (not their actual name)](https://github.com/jammerware/margiebot/wiki/Supa-Fly-Mega-EZ-Syntactic-Sugary-Responders-(not-their-actual-name))
 * [Inline Lambda Responders](https://github.com/jammerware/margiebot/wiki/Inline-Lambda-Responders)
 * [Standalone Response Processors](https://github.com/jammerware/margiebot/wiki/Standalone-Response-Processors)
