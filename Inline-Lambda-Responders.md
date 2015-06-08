@@ -1,4 +1,4 @@
-The syntax to define these responders is slightly wordier than that of [SFMEZSSRs](https://github.com/jammerware/margiebot/wiki/Supa-Fly-Mega-EZ-Syntactic-Sugary-Response-Processors-(not-their-actual-name)), but they afford the programmer a more open sandbox in which to play.
+The syntax to define these responders is slightly wordier than that of [SFMEZSSRs](https://github.com/jammerware/margiebot/wiki/Supa-Fly-Mega-EZ-Syntactic-Sugary-Responders-(not-their-actual-name)), but they afford the programmer a more open sandbox in which to play.
 
 If you've always dreamed of a world in which your bot occasionally hits on Slackbot when he speaks, this one goes out to you.
 
