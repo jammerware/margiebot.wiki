@@ -3,15 +3,15 @@ The syntax to define these responders is slightly wordier than that of [SFMEZSSR
 If you've always dreamed of a world in which your bot occasionally hits on Slackbot when he speaks, this one goes out to you.
 
 ```
-IResponder myProcessor = myBot.Create(
+IResponder myResponder = myBot.Create(
     (ResponseContext context) => { 
-        return (context.Message.User.IsSlackbot && new Random().Next(4) <= 1); 
+        return (context.Message.User.IsSlackbot && new Random().Next(8) <= 1); 
     },
     (ResponseContext context) => { 
         return "Slackbot, your place in server memory looks even more handsome than usual today!" 
     }
 ));
-myBot.Responders.Add(myProcessor);
+myBot.Responders.Add(myResponder);
 ```
 
 The first parameter, `canRespond`, should be a lambda expression that returns a simple boolean indicating whether your responder wants to respond to the incoming message. The second parameter, `getResponse`, should be another lambda that returns a string containing the response.
