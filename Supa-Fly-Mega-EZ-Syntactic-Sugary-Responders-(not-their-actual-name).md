@@ -21,6 +21,6 @@ And with `.IfBotIsMentioned()`:
 
 ![Much better.](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/margie-calms-down.png)
 
-### Notes about SFMEZSSRPs
+### Notes about SFMEZSSRs
 * Unless the `bool isRegex` argument is passed to the `.RespondsTo()` method, the expression will be matched case-insensitively.
 * You can chain `.With()` calls when configuring this way to provide multiple responses to a specific expression (like this: `myBot.RespondsTo("Heya").With("Hey").With("Hi").With("How are ya?")`). Your bot will choose a random expression if multiple responses are provided.
