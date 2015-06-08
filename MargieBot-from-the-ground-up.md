@@ -19,7 +19,7 @@ In the [repository](https://github.com/jammerware/margiebot) for MargieBot, you'
 
 ![Margie's online.](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/margie-online.png)
 
-Now, the bot running in your Slack is by default configured with a bunch of stock response processors that may not be what you're interested. It's also [aliased](https://github.com/jammerware/margiebot/wiki/Tips-&-Tricks-for-MargieBot-Pros#bot-mentions) as "Margie," which may or may not be appropriate for your bot. To open the hood and create your own custom response processors, open the file `MainWindowViewModel.cs` in the MargieBot.UI project and navigate to the method `GetResponseProcessors()`. You can, at your own pace, completely obliterate and/or modify the contents of this method to customize your bot's behavior and responses - see the guide[here](https://github.com/jammerware/margiebot/wiki/Configuring-responses) to learn about custom response processors. Similarly, you can modify the `GetAliases()` method to return any aliases you want your bot to respond to and the `GetStaticResponseContextData()` method to pass static data to your bot's processors.
+Now, the bot running in your Slack is by default configured with a bunch of stock responders that may not be what you're interested. It's also [aliased](https://github.com/jammerware/margiebot/wiki/Tips-&-Tricks-for-MargieBot-Pros#bot-mentions) as "Margie," which may or may not be appropriate for your bot. To open the hood and create your own custom responders, open the file `MainWindowViewModel.cs` in the MargieBot.UI project and navigate to the method `GetResponders()`. You can, at your own pace, completely obliterate and/or modify the contents of this method to customize your bot's behavior and responses - see the guide[here](https://github.com/jammerware/margiebot/wiki/Configuring-responses) to learn about custom responders. Similarly, you can modify the `GetAliases()` method to return any aliases you want your bot to respond to and the `GetStaticResponseContextData()` method to pass static data to your bot's responders.
 
 That's all it takes - you've got your very own bot!
 
@@ -63,11 +63,11 @@ myBot.MessageReceived += (string messageData) {
 };
 ```
 
-Don't forget to use the `.ResponseProcessors` and `.Aliases` to customize your bot - that's the whole point, right?
+Don't forget to use the `.Responders` and `.Aliases` to customize your bot - that's the whole point, right?
 
 ```
 myBot.Aliases = new List<string>() { "Margie" };
-myBot.ResponseProcessors.Add(myCustomProcessorThatIMadeUp);
+myBot.Responders.Add(new CustomResponderThatIMadeUp());
 ```
 
 When your bot has been configured to your satisfaction, just call `.Connect()` on it and pass the API token given to you when you defined your bot in your Slack team settings. Then watch the magic start:
