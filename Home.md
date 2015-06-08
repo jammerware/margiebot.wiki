@@ -14,7 +14,7 @@ myBot.Connect("<your bot's slack API token>");
 If you can write it in C# or VB, MargieBot can bring it to life in Slack. Want to call a coworker a scruffy-looking nerf-herder every time he says the phrase "technical debt" in a public channel, but only if it's at the bottom of the hour? MargieBot has your back.
 
 ```
-public class TechDebtResponseProcessor : IResponseProcessor
+public class TechDebtResponder : IResponder
 {
         public bool CanRespond(ResponseContext context)
         {
@@ -33,7 +33,7 @@ public class TechDebtResponseProcessor : IResponseProcessor
         }
 }
 
-myBot.ResponseProcessors.Add(new TechDebtResponseProcessor());
+myBot.Responders.Add(new TechDebtResponder());
 ```
 
 To get started, check out our guide on [configuring MargieBot's responses](https://github.com/jammerware/margiebot/wiki/Configuring-responses), our [tips and tricks](https://github.com/jammerware/margiebot/wiki/Tips-&-Tricks-for-MargieBot-Pros), or, if you're brand new to Slack and its bots, [MargieBot from the ground up](https://github.com/jammerware/margiebot/wiki/MargieBot-from-the-ground-up). 
