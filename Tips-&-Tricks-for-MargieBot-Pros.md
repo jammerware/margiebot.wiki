@@ -24,3 +24,6 @@ As will this one:
 However, to make your bot feel more responsive and to allow your users to interact with it more naturally, you might find it helpful to "alias" your bot so that the `BotWasMentioned` property will be set to `true` when your users enter an informal name for your bot. In the example application, notice that we add a single alias - "Margie". This allows us to respond naturally when a user forgets that our bot's full name is actually MargieBot but is expecting an answer anyway.
 
 ![Oops, forgot her name](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/alias-example.png)
+
+## SlackConnector
+If you want the core of MargieBot without some of the extra baggage I've added on, a friendly developer has ported it into a Nuget package called SlackConnector. You can check it out on Github [here](https://github.com/workshop2/slackconnector)!
