@@ -43,7 +43,7 @@ Get the MargieBot solution from this github repository ([here](https://github.co
 
 ![Downloading MargieBot's Source](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/downloading-margie-source.png)
 
-Open the solution in Visual Studio 2013 or greater ([Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) works if you, too, are a poor developer) and Build All. 
+Open the solution in Visual Studio 2015 or greater ([Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) works if you, too, are a poor developer) and Build All. 
 
 # Bringing your bot to life
 To create your bot in code, all you need to do is call a parameterless constructor:
