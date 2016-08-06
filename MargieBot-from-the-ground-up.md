@@ -48,7 +48,7 @@ Open the solution in Visual Studio 2015 or greater ([Community Edition](https://
 # Bringing your bot to life
 To create your bot in code, all you need to do is call a parameterless constructor:
 
-`Bot myBot = new Bot();`
+`var myBot = new Bot();`
 
 The Bot class raises a couple of events that you can optionally listen for, if that's your thing:
 
