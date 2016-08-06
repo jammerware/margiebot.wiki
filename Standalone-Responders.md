@@ -10,15 +10,15 @@ public class PatchNotesResponder : IResponder
 
     public BotMessage GetResponse(ResponseContext context)
     {
-        Version version = Assembly.GetExecutingAssembly().GetName().Version;
-        string[] patchNotes = File.ReadAllLines("my-patch-notes.txt");
+        var version = Assembly.GetExecutingAssembly().GetName().Version;
+        var patchNotes = File.ReadAllLines("my-patch-notes.txt");
 
-        StringBuilder builder = new StringBuilder();
+        var builder = new StringBuilder();
         builder.AppendLine(@"I'm Margiebot v." + version.Major.ToString() + "." + version.Minor.ToString() + "." + version.Build.ToString() + "!");
         builder.Append("Here's what all's been goin' on with me lately.");
 
         builder.AppendLine("```");
-        foreach (string line in patchNotes) {
+        foreach (var line in patchNotes) {
             builder.AppendLine(line);
         }
         builder.AppendLine("```");
@@ -27,7 +27,7 @@ public class PatchNotesResponder : IResponder
     }
 }
 
-myBot.Responders.Add(new PatchNotesResponder ());
+myBot.Responders.Add(new PatchNotesResponder());
 ```
 
 All it takes to build your own fully customizable responder is a class that implements the interface `IResponder` which you'll find in MargieBot's Nuget package. Implement the two required methods `CanRespond` and `GetResponse`, and you're off to the races.
