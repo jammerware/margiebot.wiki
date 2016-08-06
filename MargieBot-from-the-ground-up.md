@@ -1,7 +1,7 @@
 If you're new to Slack, Github, or even the object-oriented principles that make interacting with MargieBot a breeze, this guide is for you. Read on to build your own bot from the ground up.
 
 # Configuring Slack
-The first step on your journey to bot mastery is defining a new bot in the settings area of your Slack team. Go to `<yourteam>.slack.com/services`, and you'll be confronted with a menu that looks a bit like this: 
+The first step on your journey to bot mastery is defining a new bot in the settings area of your Slack team. Go to `<yourteam>.slack.com/apps/manage`, and you'll be confronted with a menu that looks a bit like this: 
 
 ![Configuring Slack](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/configuring-slack-bot.png)
 
