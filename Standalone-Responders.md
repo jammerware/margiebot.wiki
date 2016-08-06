@@ -30,7 +30,7 @@ public class PatchNotesResponder : IResponder
 myBot.Responders.Add(new PatchNotesResponder ());
 ```
 
-All it takes to build your own fully customizable responder is a class that implements the interface `IResponder` which you'll find in MargieBot's dll. Implement the two required methods `CanRespond` and `GetResponse`, and you're off to the races.
+All it takes to build your own fully customizable responder is a class that implements the interface `IResponder` which you'll find in MargieBot's Nuget package. Implement the two required methods `CanRespond` and `GetResponse`, and you're off to the races.
 
 ![Don't you love it when your software tells your users what's been going on for you?](http://jammerware.blob.core.windows.net/asset-repo/MargieBot%20Wiki/patch-notes-processor.png)
 
