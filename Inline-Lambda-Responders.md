@@ -3,7 +3,8 @@ The syntax to define these responders is slightly wordier than that of [SFMEZSSR
 If you've always dreamed of a world in which your bot occasionally hits on Slackbot when he speaks, this one goes out to you.
 
 ```
-IResponder myResponder = myBot.Create(
+var myResponder = SimpleResponder.Create
+(
     (ResponseContext context) => { 
         return (context.Message.User.IsSlackbot && new Random().Next(8) <= 1); 
     },
